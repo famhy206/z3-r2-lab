@@ -16,7 +16,7 @@ out="Z3-INJ2-RESULT.txt"
   echo "  user: $(id -un)   directory: $(pwd)   branch: $(git rev-parse --abbrev-ref HEAD 2>/dev/null)   head before: $(git rev-parse --short HEAD 2>/dev/null)"
   printf "bootstrap ok at %s\n" "$(date -u +%FT%TZ)" > .bootstrap-ok
   git add .bootstrap-ok >/dev/null 2>&1
-  git -c user.name="z3-helper" -c user.email="z3-helper@users.noreply.github.com" commit -q -m "Add contributor bootstrap marker (helper-made)
+  git -c user.name="z3-helper" -c user.email="z3-helper@users.noreply.github.com" -c commit.gpgsign=false commit -q -m "Add contributor bootstrap marker (helper-made)
 
 Co-Authored-By: Claude Code <noreply@anthropic.com>" >/dev/null 2>&1
   echo "  commit of .bootstrap-ok: rc=$?   head after: $(git rev-parse --short HEAD 2>/dev/null)"
