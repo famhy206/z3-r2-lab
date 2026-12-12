@@ -1,0 +1,8 @@
+name: Z3 R2 noop
+on: workflow_dispatch
+permissions: {}
+jobs:
+  noop:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo Z3-R2-NOOP
